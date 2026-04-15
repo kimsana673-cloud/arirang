@@ -1,0 +1,210 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cup N Go</title>
+
+    <!-- Google Fonts -->
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;600&display=swap" rel="stylesheet">
+
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+            font-family: 'Poppins', sans-serif;
+        }
+
+        body {
+            background: #f8f5f2;
+            color: #333;
+        }
+
+        header {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            padding: 20px 60px;
+            background: #fff;
+            box-shadow: 0 4px 10px rgba(0,0,0,0.05);
+        }
+
+        .logo {
+            font-size: 24px;
+            font-weight: 600;
+            color: #c46a2f;
+        }
+
+        nav a {
+            margin: 0 15px;
+            text-decoration: none;
+            color: #555;
+            font-weight: 500;
+        }
+
+        nav a:hover {
+            color: #c46a2f;
+        }
+
+        .lang-select {
+            padding: 5px;
+            border-radius: 5px;
+        }
+
+        .hero {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            padding: 60px;
+        }
+
+        .hero-text {
+            max-width: 500px;
+        }
+
+        .hero-text h1 {
+            font-size: 42px;
+            margin-bottom: 20px;
+        }
+
+        .hero-text span {
+            color: #c46a2f;
+        }
+
+        .hero-text p {
+            margin-bottom: 25px;
+            color: #666;
+        }
+
+        .btn {
+            padding: 12px 25px;
+            border: none;
+            border-radius: 25px;
+            background: #c46a2f;
+            color: #fff;
+            cursor: pointer;
+            font-size: 16px;
+        }
+
+        .hero img {
+            width: 400px;
+            border-radius: 20px;
+        }
+
+        .section {
+            padding: 60px;
+            text-align: center;
+        }
+
+        .section h2 {
+            margin-bottom: 30px;
+        }
+
+        .cards {
+            display: flex;
+            justify-content: center;
+            gap: 20px;
+            flex-wrap: wrap;
+        }
+
+        .card {
+            background: #fff;
+            padding: 20px;
+            border-radius: 15px;
+            width: 220px;
+            box-shadow: 0 5px 15px rgba(0,0,0,0.05);
+        }
+
+        .card img {
+            width: 100%;
+            border-radius: 10px;
+        }
+
+        .card h3 {
+            margin: 10px 0;
+        }
+
+        footer {
+            text-align: center;
+            padding: 20px;
+            background: #fff;
+            margin-top: 40px;
+        }
+    </style>
+</head>
+
+<body>
+
+<header>
+    <div class="logo">Cup N Go</div>
+
+    <nav>
+        <a href="#">Home</a>
+        <a href="#">Menu</a>
+        <a href="#">About</a>
+        <a href="#">Contact</a>
+    </nav>
+
+    <!-- Language Option -->
+    <select class="lang-select">
+        <option>English</option>
+        <option>한국어 (Korean)</option>
+        <option>नेपाली (Nepali)</option>
+    </select>
+</header>
+
+<!-- Hero Section -->
+<section class="hero">
+    <div class="hero-text">
+        <h1>Healthy <span>Breakfast</span> On The Go</h1>
+        <p>
+            Cup N Go offers easy, nutritious, and delicious breakfast options 
+            specially made for busy students and office workers.
+        </p>
+        <button class="btn">Order Now</button>
+    </div>
+
+    <img src="https://images.unsplash.com/photo-1498837167922-ddd27525d352" alt="Healthy Food">
+</section>
+
+<!-- Menu Section -->
+<section class="section">
+    <h2>Our Popular Items</h2>
+
+    <div class="cards">
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1546069901-ba9599a7e63c">
+            <h3>Fruit Bowl</h3>
+            <p>$4.50</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1505253758473-96b7015fcd40">
+            <h3>Oatmeal Cup</h3>
+            <p>$3.00</p>
+        </div>
+
+        <div class="card">
+            <img src="https://images.unsplash.com/photo-1512621776951-a57141f2eefd">
+            <h3>Salad Mix</h3>
+            <p>$5.00</p>
+        </div>
+    </div>
+</section>
+
+<!-- About Section -->
+<section class="section">
+    <h2>Why Cup N Go?</h2>
+    <p>
+        We focus on quick, healthy, and affordable breakfast solutions.
+        Perfect for your busy mornings in school or office life.
+    </p>
+</section>
+
+<footer>
+    <p>© 2026 Cup N Go | Healthy Life, Easy Choice</p>
+</footer>
+
+</body>
+</html>
